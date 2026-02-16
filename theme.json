@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#FF6F61",
+          "name": "Primary Coral"
+        },
+        {
+          "slug": "secondary",
+          "color": "#FFE066",
+          "name": "Sunny Yellow"
+        },
+        {
+          "slug": "neutral-dark",
+          "color": "#333333",
+          "name": "Dark Neutral"
+        },
+        {
+          "slug": "neutral-light",
+          "color": "#F7F7F7",
+          "name": "Light Neutral"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Poppins, sans-serif",
+          "name": "Poppins",
+          "slug": "poppins"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "size": "0.875rem",
+          "name": "Small"
+        },
+        {
+          "slug": "normal",
+          "size": "1rem",
+          "name": "Normal"
+        },
+        {
+          "slug": "large",
+          "size": "2rem",
+          "name": "Large"
+        },
+        {
+          "slug": "heading",
+          "size": "3rem",
+          "name": "Heading"
+        }
+      ]
+    },
+    "spacing": {
+      "padding": {
+        "blockGap": "2rem",
+        "contentPadding": "1.5rem"
+      }
+    },
+    "border": {
+      "radius": {
+        "small": "6px",
+        "medium": "12px",
+        "large": "24px"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "neutral-light",
+      "text": "neutral-dark"
+    },
+    "typography": {
+      "fontFamily": "Poppins, sans-serif"
+    },
+    "spacing": {
+      "padding": "1.5rem"
+    },
+    "blocks": {
+      "core/button": {
+        "border": {
+          "radius": "12px"
+        },
+        "color": {
+          "background": "primary",
+          "text": "neutral-light"
+        },
+        "typography": {
+          "fontWeight": "600"
+        }
+      },
+      "core/heading": {
+        "typography": {
+          "fontFamily": "Poppins, sans-serif",
+          "lineHeight": "1.2"
+        },
+        "color": {
+          "text": "primary"
+        }
+      },
+      "core/group": {
+        "spacing": {
+          "padding": "2rem"
+        }
+      }
+    }
+  }
+}
